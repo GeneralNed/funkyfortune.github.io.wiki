@@ -1,1 +1,3 @@
-Welcome to the funkyfortune.github.io wiki!
+Post ideas:
+
+* [Giving government power?](Giving government power?)
