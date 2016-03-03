@@ -5,3 +5,7 @@ Post ideas:
 * The Burden of the Majority
 * Who is to blame for our government?
 * [Artilces and Links to respond to](https://github.com/FunkyFortune/funkyfortune.github.io/wiki/Articles-and-Links-to-respond-to)
+* Hebrews 11 1 (Faith vs Hope)
+* Santa Clause and the Easter Bunny
+* What is the scientific method anyway
+* Can we have morality without god?
