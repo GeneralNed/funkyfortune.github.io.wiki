@@ -9,3 +9,4 @@ Post ideas:
 * Santa Clause and the Easter Bunny
 * What is the scientific method anyway
 * Can we have morality without god?
+* [Is pi day a good idea?](https://github.com/FunkyFortune/funkyfortune.github.io/wiki/Is-pi-day-a-good-idea%3F)
