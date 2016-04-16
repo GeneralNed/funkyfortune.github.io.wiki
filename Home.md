@@ -10,3 +10,4 @@ Post ideas:
 * What is the scientific method anyway
 * Can we have morality without god?
 * [Is pi day a good idea?](https://github.com/FunkyFortune/funkyfortune.github.io/wiki/Is-pi-day-a-good-idea%3F)
+* AI, playing god, can a machine have a mind, would it be moral to make robots that have a desire to do anything other than what they are built for?
