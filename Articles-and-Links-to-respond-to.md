@@ -2,7 +2,7 @@
 
 * http://sixdayscience.com/2015/05/11/my-testimony/ 
 
-* http://warhornmedia.com/2016/03/07/an-open-letter-to-rey-from-star-wars/ [Notes: Women in the Bible]
+* http://warhornmedia.com/2016/03/07/an-open-letter-to-rey-from-star-wars/ [[Notes: Women in the Bible](https://github.com/FunkyFortune/funkyfortune.github.io/wiki/Women-in-the-Bible)]
 
 "Evidence" for god found?
 
